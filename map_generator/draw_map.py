@@ -1,9 +1,7 @@
 import numpy as np
 from pyray import *
 
-from make_map import GRID_WIDTH, GRID_HEIGHT, CELL_SIZE
-
-COLORS = GRAY, GREEN, RED, BLUE, YELLOW, PURPLE, ORANGE
+from map_generator.make_map import GRID_WIDTH, GRID_HEIGHT, CELL_SIZE, COLORS
 
 
 def draw_map_with_path(grid_data):

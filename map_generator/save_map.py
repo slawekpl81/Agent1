@@ -1,6 +1,8 @@
 import os
 import numpy as np
 import json
+
+
 def save_next_map(grid_data):
     """
     Sprawdza pliki map1.json, map2.json, itd. i tworzy następny
@@ -32,7 +34,7 @@ def save_next_map(grid_data):
     # 2. Zapisywanie danych do nowego pliku
     try:
         # Użycie json do zapisywania struktur danych jest najlepszą praktyką
-        with open(filename, 'w') as f:
+        with open(filename, "w") as f:
             # json.dump(grid_data, f)
             json.dump(grid_data.tolist(), f, indent=2)
 
